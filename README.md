@@ -178,6 +178,7 @@ If you found this repository helpful:
 | [0620-not-boring-movies](https://github.com/sreya1711/Leetcode/tree/master/0620-not-boring-movies) |
 | [0627-swap-sex-of-employees](https://github.com/sreya1711/Leetcode/tree/master/0627-swap-sex-of-employees) |
 | [1075-project-employees-i](https://github.com/sreya1711/Leetcode/tree/master/1075-project-employees-i) |
+| [1327-list-the-products-ordered-in-a-period](https://github.com/sreya1711/Leetcode/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1757-recyclable-and-low-fat-products](https://github.com/sreya1711/Leetcode/tree/master/1757-recyclable-and-low-fat-products) |
 ## Sliding Window
 |  |
